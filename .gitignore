@@ -1,0 +1,14 @@
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+
+# Original source images not used by the published site
+*.HEIC
+*.DNG
+foto.jpeg
+IMG_*.jpeg
+logo-stlouis-BAmY44tV.png

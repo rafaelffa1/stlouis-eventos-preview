@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://seusantochurrasco.com.br/</loc>
+    <lastmod>2026-04-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/hero-truck.jpg</image:loc>
+      <image:title>Buffet de churrasco para casamento em Brasilia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/logo-site-st-louis.png</image:loc>
+      <image:title>Logo ST. Louis O seu santo churrasco</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/grill-station.jpg</image:loc>
+      <image:title>Buffet de churrasco em Brasilia com parrilla ao vivo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/prep-team.jpg</image:loc>
+      <image:title>Buffet de churrasco para casamento preparando tabuas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/sliced-steak.jpg</image:loc>
+      <image:title>Churrasco para casamento com cortes servidos em tabua</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/buffet-table.jpg</image:loc>
+      <image:title>Churrasco em casa com buffet completo e acompanhamentos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://seusantochurrasco.com.br/buffet-de-casamento-brasilia/</loc>
+    <lastmod>2026-04-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/prep-team.jpg</image:loc>
+      <image:title>Buffet de casamento em Brasilia com equipe e mise en place</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/sliced-steak.jpg</image:loc>
+      <image:title>Churrasco para casamento com cortes servidos em tabua</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://seusantochurrasco.com.br/buffet-de-churrasco-brasilia/</loc>
+    <lastmod>2026-04-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/grill-station.jpg</image:loc>
+      <image:title>Buffet de churrasco em Brasilia com parrilla ao vivo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/raw-cuts.jpg</image:loc>
+      <image:title>Cortes selecionados para buffet de churrasco</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://seusantochurrasco.com.br/churrasco-para-casamento/</loc>
+    <lastmod>2026-04-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/sliced-steak.jpg</image:loc>
+      <image:title>Churrasco para casamento com servico em tabua</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/prep-team.jpg</image:loc>
+      <image:title>Equipe preparando churrasco para casamento</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://seusantochurrasco.com.br/churrasco-em-casa-brasilia/</loc>
+    <lastmod>2026-04-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/buffet-table.jpg</image:loc>
+      <image:title>Churrasco em casa em Brasilia com buffet de apoio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seusantochurrasco.com.br/assets/raw-cuts.jpg</image:loc>
+      <image:title>Cortes premium para churrasco em casa</image:title>
+    </image:image>
+  </url>
+</urlset>
